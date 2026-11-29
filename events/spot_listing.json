@@ -1,6 +1,6 @@
 {
   "type": "spot_listing",
-  "updated": 1795842238,
+  "updated": 1795925669,
   "events": [
     {
       "id": "e7062a3432d1648e",
@@ -3302,7 +3302,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1795842238,
+      "last_updated_ts": 1795925669,
       "fields": {
         "ticker": "AERO",
         "exchange": "OKX",
@@ -3317,9 +3317,9 @@
         "price_source": "Binance AEROUSDT 1h",
         "pre7d_change_pct": -13.40719332,
         "post_listing_change_pct": -0.03708511033,
-        "btc_post_change_pct": -18.87326509,
-        "relative_vs_btc_post_pp": -9.86769541,
-        "post_window_hours": 400.1,
+        "btc_post_change_pct": -19.73548888,
+        "relative_vs_btc_post_pp": -11.02661013,
+        "post_window_hours": 423.2,
         "flags": null,
         "source_url": "https://www.okx.com/trade-spot/aero-usdc",
         "title": "OKX spot AERO-USDC",
@@ -3498,6 +3498,76 @@
           "D-2_pct": -0.6842509836,
           "D-1_pct": -2.25442774,
           "total_7d_pct": -14.73330928,
+          "price_source": "Binance BTCUSDT 1h"
+        }
+      ]
+    },
+    {
+      "id": "010bf43267c9c64f",
+      "event_ts": 1795755120,
+      "event_time_utc8": "2026-11-27 12:52",
+      "is_future": false,
+      "status": "occurred",
+      "data_source": "bithumb",
+      "last_seen_ts": null,
+      "absence_streak": 0,
+      "frozen": false,
+      "last_updated_ts": 1795925669,
+      "fields": {
+        "ticker": "BTW",
+        "exchange": "Bithumb",
+        "region": "KR",
+        "pairs": "KRW",
+        "announce_time_utc8": "2026-11-27 12:52",
+        "list_time_utc8": "2026-11-27 12:52",
+        "list_utc8": "2026-11-27 12:52",
+        "list_time_source": "bithumb_v1_notices",
+        "coingecko_id": "bitway",
+        "coingecko_match": "search(symbol-only, rank 43)",
+        "price_source": "CoinGecko bitway hourly",
+        "pre7d_change_pct": 67.48424176,
+        "post_listing_change_pct": 26.72424146,
+        "btc_post_change_pct": -3.427968931,
+        "relative_vs_btc_post_pp": 30.15221039,
+        "post_window_hours": 47.4,
+        "flags": null,
+        "source_url": "https://feed.bithumb.com/notice/1655883",
+        "title": "비트웨이(BTW) 원화 마켓 추가 (거래 오픈 오후 10시 예정)",
+        "announce_utc8": "2026-11-27 12:52"
+      },
+      "pre7d_daily": [
+        {
+          "ticker": "BTW",
+          "exchange": "Bithumb",
+          "series": "BTW",
+          "list_time_utc8": "2026-11-27 12:52",
+          "list_utc8": "2026-11-27 12:52",
+          "D-7_start_utc8": "2026-11-20 12:52",
+          "D-7_pct": 11.04359527,
+          "D-6_pct": 6.880924931,
+          "D-5_pct": 0.1761289294,
+          "D-4_pct": 1.851610638,
+          "D-3_pct": 10.99234601,
+          "D-2_pct": 16.85229783,
+          "D-1_pct": 6.639426036,
+          "total_7d_pct": 67.48424176,
+          "price_source": "CoinGecko bitway hourly"
+        },
+        {
+          "ticker": "BTW",
+          "exchange": "Bithumb",
+          "series": "BTC",
+          "list_time_utc8": "2026-11-27 12:52",
+          "list_utc8": "2026-11-27 12:52",
+          "D-7_start_utc8": "2026-11-20 12:52",
+          "D-7_pct": -8.713337598,
+          "D-6_pct": 4.616743299,
+          "D-5_pct": 3.244508633,
+          "D-4_pct": -1.546178707,
+          "D-3_pct": -1.518918154,
+          "D-2_pct": 2.285573404,
+          "D-1_pct": 1.038203698,
+          "total_7d_pct": -1.199105739,
           "price_source": "Binance BTCUSDT 1h"
         }
       ]
