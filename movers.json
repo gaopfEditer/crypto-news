@@ -1,6 +1,6 @@
 {
- "updated": 1796003862,
- "updated_utc8": "2026-11-30 09:57:42",
+ "updated": 1796008346,
+ "updated_utc8": "2026-11-30 11:12:26",
  "price_source": "fapi_usdt_perp",
  "market": "usdt_perpetual",
  "min_quote_volume_usd": 5000000,
@@ -8,34 +8,11 @@
  "refresh_note": "计划约每小时更新；GitHub Actions 定时与发布队列可能导致实际间隔数小时",
  "gainers": [
   {
-   "symbol": "FIGHTUSDT",
-   "base": "FIGHT",
-   "price": 0.012737,
-   "change_pct": 330.74,
-   "quote_volume": 551347581.76,
-   "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
-   "factors": [
-    {
-     "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 9.0 倍（约 $551.3M vs 均 $61.5M）"
-    },
-    {
-     "kind": "futures",
-     "text": "资金费率 0.225%（多头支付费率，或反映合约侧情绪）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 729.5%"
-    }
-   ],
-   "trade_count": 8369599
-  },
-  {
    "symbol": "EVAAUSDT",
    "base": "EVAA",
-   "price": 10.0191,
-   "change_pct": 297.11,
-   "quote_volume": 2340013790.42,
+   "price": 10.6691,
+   "change_pct": 434.74,
+   "quote_volume": 2450043325.45,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
@@ -54,44 +31,48 @@
     },
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 3.9 倍（约 $2340.0M vs 均 $602.0M）"
+     "text": "24h 成交额约为近7日日均的 4.1 倍（约 $2450.0M vs 均 $602.0M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 0.232%（多头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.220%（多头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 141.5%"
     }
    ],
-   "trade_count": 35383598
+   "trade_count": 36896064
   },
   {
-   "symbol": "ICNTUSDT",
-   "base": "ICNT",
-   "price": 0.3396,
-   "change_pct": 30.57,
-   "quote_volume": 66693662.62,
+   "symbol": "FIGHTUSDT",
+   "base": "FIGHT",
+   "price": 0.014699,
+   "change_pct": 397.76,
+   "quote_volume": 599242626.54,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 2.8 倍（约 $66.7M vs 均 $24.0M）"
+     "text": "24h 成交额约为近7日日均的 9.7 倍（约 $599.2M vs 均 $61.5M）"
     },
     {
      "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 44.3%"
+     "text": "资金费率 0.215%（多头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 729.5%"
     }
    ],
-   "trade_count": 964553
+   "trade_count": 9139388
   },
   {
    "symbol": "BTWUSDT",
    "base": "BTW",
-   "price": 1.5898,
-   "change_pct": 29.93,
-   "quote_volume": 124190013.94,
+   "price": 1.7003,
+   "change_pct": 38.79,
+   "quote_volume": 134717511.97,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -114,21 +95,40 @@
     },
     {
      "kind": "futures",
-     "text": "资金费率 0.016%（多头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.018%（多头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 22.1%"
     }
    ],
-   "trade_count": 2353408
+   "trade_count": 2615099
+  },
+  {
+   "symbol": "ICNTUSDT",
+   "base": "ICNT",
+   "price": 0.3419,
+   "change_pct": 32.98,
+   "quote_volume": 68303150.87,
+   "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
+   "factors": [
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 2.9 倍（约 $68.3M vs 均 $24.0M）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 44.3%"
+    }
+   ],
+   "trade_count": 982054
   },
   {
    "symbol": "SPACEUSDT",
    "base": "SPACE",
-   "price": 0.005441,
-   "change_pct": 27.04,
-   "quote_volume": 26086714.49,
+   "price": 0.00539,
+   "change_pct": 26.85,
+   "quote_volume": 27280472.38,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
@@ -137,78 +137,86 @@
     },
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 3.1 倍（约 $26.1M vs 均 $8.5M）"
+     "text": "24h 成交额约为近7日日均的 3.2 倍（约 $27.3M vs 均 $8.5M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 0.060%（多头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.045%（多头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 50.3%"
     }
    ],
-   "trade_count": 499095
+   "trade_count": 512866
   },
   {
-   "symbol": "EULUSDT",
-   "base": "EUL",
-   "price": 0.8248,
-   "change_pct": 22.72,
-   "quote_volume": 27343161.44,
+   "symbol": "LYNUSDT",
+   "base": "LYN",
+   "price": 0.01957,
+   "change_pct": 25.05,
+   "quote_volume": 7004775.15,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 14.6 倍（约 $27.3M vs 均 $1.9M）"
+     "text": "24h 成交额约为近7日日均的 3.2 倍（约 $7.0M vs 均 $2.2M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 -0.779%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.020%（多头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 10.2%"
     }
    ],
-   "trade_count": 471273
+   "trade_count": 176977
+  },
+  {
+   "symbol": "YBUSDT",
+   "base": "YB",
+   "price": 0.07349,
+   "change_pct": 22.98,
+   "quote_volume": 9020571.69,
+   "direction_note": "短线偏强，结合下方因素判断持续性。",
+   "factors": [
+    {
+     "kind": "futures",
+     "text": "资金费率 -0.217%（空头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 8.8%"
+    }
+   ],
+   "trade_count": 190420
   },
   {
    "symbol": "MARSCOINUSDT",
    "base": "MARSCOIN",
-   "price": 0.03356,
-   "change_pct": 22.57,
-   "quote_volume": 21834981.82,
+   "price": 0.03323,
+   "change_pct": 21.54,
+   "quote_volume": 24722642.94,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 2.5 倍（约 $21.8M vs 均 $8.8M）"
+     "text": "24h 成交额约为近7日日均的 2.8 倍（约 $24.7M vs 均 $8.8M）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 23.6%"
     }
    ],
-   "trade_count": 291663
-  },
-  {
-   "symbol": "IDOLUSDT",
-   "base": "IDOL",
-   "price": 0.023814,
-   "change_pct": 17.78,
-   "quote_volume": 51777703.35,
-   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 1297702
+   "trade_count": 330110
   },
   {
    "symbol": "PONSUSDT",
    "base": "PONS",
-   "price": 0.1208,
-   "change_pct": 16.71,
-   "quote_volume": 29220518.68,
+   "price": 0.1229,
+   "change_pct": 20.49,
+   "quote_volume": 30789634.26,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -216,54 +224,54 @@
      "text": "合约持仓（OI）近1日增仓约 6.1%"
     }
    ],
-   "trade_count": 341732
+   "trade_count": 354155
   },
   {
-   "symbol": "YBUSDT",
-   "base": "YB",
-   "price": 0.06942,
-   "change_pct": 16.28,
-   "quote_volume": 7566105.74,
-   "direction_note": "短线偏强，结合下方因素判断持续性。",
+   "symbol": "ROBOUSDT",
+   "base": "ROBO",
+   "price": 0.003714,
+   "change_pct": 18.7,
+   "quote_volume": 99972084.33,
+   "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
-     "kind": "futures",
-     "text": "资金费率 -0.261%（空头支付费率，或反映合约侧情绪）"
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 4.5 倍（约 $100.0M vs 均 $22.2M）"
     },
     {
      "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 8.8%"
+     "text": "合约持仓（OI）近1日增仓约 52.3%"
     }
    ],
-   "trade_count": 166284
+   "trade_count": 3364294
   }
  ],
  "losers": [
   {
    "symbol": "BLURUSDT",
    "base": "BLUR",
-   "price": 0.003796,
-   "change_pct": -33.65,
-   "quote_volume": 45153957.52,
+   "price": 0.004012,
+   "change_pct": -30.67,
+   "quote_volume": 52706330.86,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "futures",
-     "text": "资金费率 -0.151%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.116%（空头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 5.1%"
     }
    ],
-   "trade_count": 993691
+   "trade_count": 1119603
   },
   {
    "symbol": "GRVTUSDT",
    "base": "GRVT",
-   "price": 0.0938,
-   "change_pct": -31.03,
-   "quote_volume": 26108105.95,
+   "price": 0.0953,
+   "change_pct": -29.56,
+   "quote_volume": 26677681.1,
    "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
    "factors": [
     {
@@ -272,25 +280,25 @@
     },
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 3.3 倍（约 $26.1M vs 均 $7.9M）"
+     "text": "24h 成交额约为近7日日均的 3.4 倍（约 $26.7M vs 均 $7.9M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 -0.154%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.102%（空头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日减仓约 42.4%"
     }
    ],
-   "trade_count": 354535
+   "trade_count": 363352
   },
   {
    "symbol": "WLFIUSDT",
    "base": "WLFI",
-   "price": 0.01306,
-   "change_pct": -27.77,
-   "quote_volume": 208193298.9,
+   "price": 0.01331,
+   "change_pct": -25.18,
+   "quote_volume": 196625973.52,
    "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
    "factors": [
     {
@@ -310,150 +318,112 @@
     },
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 1.7 倍（约 $208.2M vs 均 $123.6M）"
+     "text": "24h 成交额约为近7日日均的 1.6 倍（约 $196.6M vs 均 $123.6M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 -0.246%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.193%（空头支付费率，或反映合约侧情绪）"
     }
    ],
-   "trade_count": 1834365
+   "trade_count": 1703392
   },
   {
-   "symbol": "THEUSDT",
-   "base": "THE",
-   "price": 0.02823,
-   "change_pct": -11.62,
-   "quote_volume": 96626132.01,
-   "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
-   "factors": [
-    {
-     "kind": "news",
-     "text": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over",
-     "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
-    },
-    {
-     "kind": "news",
-     "text": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-     "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
-    },
-    {
-     "kind": "news",
-     "text": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking ",
-     "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599"
-    },
-    {
-     "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 3.2 倍（约 $96.6M vs 均 $30.6M）"
-    },
-    {
-     "kind": "futures",
-     "text": "资金费率 -0.036%（空头支付费率，或反映合约侧情绪）"
-    }
-   ],
-   "trade_count": 1545917
-  },
-  {
-   "symbol": "CFGUSDT",
-   "base": "CFG",
-   "price": 0.05596,
-   "change_pct": -11.26,
-   "quote_volume": 28066341.15,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
-   "factors": [
-    {
-     "kind": "futures",
-     "text": "资金费率 -0.529%（空头支付费率，或反映合约侧情绪）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日减仓约 13.5%"
-    }
-   ],
-   "trade_count": 485369
-  },
-  {
-   "symbol": "PORTALUSDT",
-   "base": "PORTAL",
-   "price": 0.01381,
-   "change_pct": -10.79,
-   "quote_volume": 65302195.74,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
-   "factors": [
-    {
-     "kind": "futures",
-     "text": "资金费率 -0.037%（空头支付费率，或反映合约侧情绪）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日减仓约 23.4%"
-    }
-   ],
-   "trade_count": 1140425
-  },
-  {
-   "symbol": "METUSDT",
-   "base": "MET",
-   "price": 0.1542,
-   "change_pct": -10.24,
-   "quote_volume": 16126320.07,
+   "symbol": "LABUSDT",
+   "base": "LAB",
+   "price": 0.03368,
+   "change_pct": -11.51,
+   "quote_volume": 67157594.98,
    "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 2.1 倍（约 $16.1M vs 均 $7.7M）"
+     "text": "24h 成交额约为近7日日均的 2.4 倍（约 $67.2M vs 均 $28.0M）"
     },
     {
      "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 12.6%"
+     "text": "资金费率 0.020%（多头支付费率，或反映合约侧情绪）"
     }
    ],
-   "trade_count": 206399
+   "trade_count": 1359394
   },
   {
-   "symbol": "SSVUSDT",
-   "base": "SSV",
-   "price": 2.331,
-   "change_pct": -10.14,
-   "quote_volume": 31066158.21,
+   "symbol": "ERAUSDT",
+   "base": "ERA",
+   "price": 0.06184,
+   "change_pct": -11.24,
+   "quote_volume": 9460854.58,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "futures",
-     "text": "资金费率 -0.015%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.022%（空头支付费率，或反映合约侧情绪）"
+    }
+   ],
+   "trade_count": 170064
+  },
+  {
+   "symbol": "PEOPLEUSDT",
+   "base": "PEOPLE",
+   "price": 0.004819,
+   "change_pct": -10.73,
+   "quote_volume": 12472644.5,
+   "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
+   "factors": [
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 2.5 倍（约 $12.5M vs 均 $5.1M）"
     },
     {
      "kind": "futures",
-     "text": "合约持仓（OI）近1日减仓约 22.2%"
+     "text": "合约持仓（OI）近1日增仓约 30.0%"
     }
    ],
-   "trade_count": 425666
+   "trade_count": 248759
   },
   {
    "symbol": "MANTRAUSDT",
    "base": "MANTRA",
-   "price": 0.001872,
-   "change_pct": -9.91,
-   "quote_volume": 8837696.32,
+   "price": 0.001884,
+   "change_pct": -9.29,
+   "quote_volume": 8719039.19,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "futures",
-     "text": "资金费率 -0.030%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.032%（空头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日减仓约 3.7%"
     }
    ],
-   "trade_count": 162029
+   "trade_count": 162475
+  },
+  {
+   "symbol": "METUSDT",
+   "base": "MET",
+   "price": 0.1557,
+   "change_pct": -9.11,
+   "quote_volume": 16170515.35,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "factors": [
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 2.1 倍（约 $16.2M vs 均 $7.7M）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 12.6%"
+    }
+   ],
+   "trade_count": 208656
   },
   {
    "symbol": "AKEUSDT",
    "base": "AKE",
-   "price": 0.000909,
-   "change_pct": -9.73,
-   "quote_volume": 85196651.58,
+   "price": 0.000905,
+   "change_pct": -9.04,
+   "quote_volume": 85461731.89,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -461,16 +431,64 @@
      "text": "合约持仓（OI）近1日减仓约 3.4%"
     }
    ],
-   "trade_count": 1439038
+   "trade_count": 1444457
+  },
+  {
+   "symbol": "MMTUSDT",
+   "base": "MMT",
+   "price": 0.1279,
+   "change_pct": -8.71,
+   "quote_volume": 96001105.91,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "factors": [
+    {
+     "kind": "event",
+     "text": "事件库：代币解锁（计划中） 2026-12-05 04:00，约流通 6.02536782%"
+    },
+    {
+     "kind": "futures",
+     "text": "资金费率 -0.110%（空头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 4.9%"
+    }
+   ],
+   "trade_count": 845825
   }
  ],
  "hot": [
   {
+   "symbol": "EVAAUSDT",
+   "base": "EVAA",
+   "price": 10.6691,
+   "change_pct": 434.74,
+   "quote_volume": 2450043325.45,
+   "direction_note": "短线偏强，结合下方因素判断持续性。",
+   "factors": [
+    {
+     "kind": "news",
+     "text": "某地址半月前低价买入EVAA获利超10倍，从5.9万美元升至65.1万美元",
+     "url": "https://www.panewslab.com/zh/articles/01a229f1-e3e6-71f2-9fa7-588aa54ba543"
+    },
+    {
+     "kind": "news",
+     "text": "某地址买入 EVAA 后以 6.51 美元均价卖出， 5.9 万美元变为 65.1 万美元",
+     "url": "https://www.odaily.news/zh-CN/newsflash/540185"
+    },
+    {
+     "kind": "event",
+     "text": "事件库：代币解锁 2026-11-27 08:00，约流通 2.996784643%"
+    }
+   ],
+   "trade_count": 36896064
+  },
+  {
    "symbol": "BTCUSDT",
    "base": "BTC",
-   "price": 59971.9,
-   "change_pct": 1.31,
-   "quote_volume": 10771759723.82,
+   "price": 60449.9,
+   "change_pct": 1.85,
+   "quote_volume": 11061290643.3,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -489,39 +507,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540203"
     }
    ],
-   "trade_count": 4259100
-  },
-  {
-   "symbol": "EVAAUSDT",
-   "base": "EVAA",
-   "price": 10.0191,
-   "change_pct": 297.11,
-   "quote_volume": 2340013790.42,
-   "direction_note": "短线偏强，结合下方因素判断持续性。",
-   "factors": [
-    {
-     "kind": "news",
-     "text": "某地址半月前低价买入EVAA获利超10倍，从5.9万美元升至65.1万美元",
-     "url": "https://www.panewslab.com/zh/articles/01a229f1-e3e6-71f2-9fa7-588aa54ba543"
-    },
-    {
-     "kind": "news",
-     "text": "某地址买入 EVAA 后以 6.51 美元均价卖出， 5.9 万美元变为 65.1 万美元",
-     "url": "https://www.odaily.news/zh-CN/newsflash/540185"
-    },
-    {
-     "kind": "event",
-     "text": "事件库：代币解锁 2026-11-27 08:00，约流通 2.996784643%"
-    }
-   ],
-   "trade_count": 35383598
+   "trade_count": 4455045
   },
   {
    "symbol": "ETHUSDT",
    "base": "ETH",
-   "price": 1654.79,
-   "change_pct": 0.85,
-   "quote_volume": 6592703823.8,
+   "price": 1675.0,
+   "change_pct": 1.79,
+   "quote_volume": 6813724901.78,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -540,14 +533,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540195"
     }
    ],
-   "trade_count": 5221607
+   "trade_count": 5461697
   },
   {
    "symbol": "FIGHTUSDT",
    "base": "FIGHT",
-   "price": 0.012737,
-   "change_pct": 330.74,
-   "quote_volume": 551347581.76,
+   "price": 0.014699,
+   "change_pct": 397.76,
+   "quote_volume": 599242626.54,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -555,14 +548,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 8369599
+   "trade_count": 9139388
   },
   {
    "symbol": "ZECUSDT",
    "base": "ZEC",
-   "price": 769.25,
-   "change_pct": 7.12,
-   "quote_volume": 1639138379.66,
+   "price": 768.17,
+   "change_pct": 5.34,
+   "quote_volume": 1651397434.63,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -576,14 +569,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540024"
     }
    ],
-   "trade_count": 5074234
+   "trade_count": 5176959
   },
   {
    "symbol": "SOXLUSDT",
    "base": "SOXL",
-   "price": 38.39,
-   "change_pct": 5.79,
-   "quote_volume": 1339143541.52,
+   "price": 38.61,
+   "change_pct": 5.06,
+   "quote_volume": 1470699167.21,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -591,14 +584,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1891219
+   "trade_count": 2039349
   },
   {
    "symbol": "SOLUSDT",
    "base": "SOL",
-   "price": 71.35,
-   "change_pct": 1.41,
-   "quote_volume": 1237426580.95,
+   "price": 72.05,
+   "change_pct": 2.1,
+   "quote_volume": 1266193168.73,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -617,29 +610,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540120"
     }
    ],
-   "trade_count": 1690950
-  },
-  {
-   "symbol": "XAUUSDT",
-   "base": "XAU",
-   "price": 3678.01,
-   "change_pct": 0.33,
-   "quote_volume": 1010957661.11,
-   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 756049
+   "trade_count": 1728746
   },
   {
    "symbol": "SKHYNIXUSDT",
    "base": "SKHYNIX",
-   "price": 884.56,
-   "change_pct": 5.19,
-   "quote_volume": 896656980.24,
+   "price": 902.06,
+   "change_pct": 6.48,
+   "quote_volume": 1064530390.03,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -647,14 +625,29 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1627648
+   "trade_count": 1816134
+  },
+  {
+   "symbol": "XAUUSDT",
+   "base": "XAU",
+   "price": 3675.67,
+   "change_pct": 0.29,
+   "quote_volume": 1115452926.83,
+   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
+   "factors": [
+    {
+     "kind": "fallback",
+     "text": "未找到明确消息，疑似资金/情绪驱动"
+    }
+   ],
+   "trade_count": 861275
   },
   {
    "symbol": "SNDKUSDT",
    "base": "SNDK",
-   "price": 89.89,
-   "change_pct": 5.06,
-   "quote_volume": 697230880.78,
+   "price": 89.97,
+   "change_pct": 4.53,
+   "quote_volume": 760610678.34,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -662,16 +655,16 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1717415
+   "trade_count": 1853961
   }
  ],
  "volume_leaders": [
   {
    "symbol": "BTCUSDT",
    "base": "BTC",
-   "price": 59971.9,
-   "change_pct": 1.31,
-   "quote_volume": 10771759723.82,
+   "price": 60449.9,
+   "change_pct": 1.85,
+   "quote_volume": 11061290643.3,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -690,14 +683,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540203"
     }
    ],
-   "trade_count": 4259100
+   "trade_count": 4455045
   },
   {
    "symbol": "ETHUSDT",
    "base": "ETH",
-   "price": 1654.79,
-   "change_pct": 0.85,
-   "quote_volume": 6592703823.8,
+   "price": 1675.0,
+   "change_pct": 1.79,
+   "quote_volume": 6813724901.78,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -716,14 +709,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540195"
     }
    ],
-   "trade_count": 5221607
+   "trade_count": 5461697
   },
   {
    "symbol": "EVAAUSDT",
    "base": "EVAA",
-   "price": 10.0191,
-   "change_pct": 297.11,
-   "quote_volume": 2340013790.42,
+   "price": 10.6691,
+   "change_pct": 434.74,
+   "quote_volume": 2450043325.45,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -741,14 +734,14 @@
      "text": "事件库：代币解锁 2026-11-27 08:00，约流通 2.996784643%"
     }
    ],
-   "trade_count": 35383598
+   "trade_count": 36896064
   },
   {
    "symbol": "ZECUSDT",
    "base": "ZEC",
-   "price": 769.25,
-   "change_pct": 7.12,
-   "quote_volume": 1639138379.66,
+   "price": 768.17,
+   "change_pct": 5.34,
+   "quote_volume": 1651397434.63,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -762,14 +755,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540024"
     }
    ],
-   "trade_count": 5074234
+   "trade_count": 5176959
   },
   {
    "symbol": "SOXLUSDT",
    "base": "SOXL",
-   "price": 38.39,
-   "change_pct": 5.79,
-   "quote_volume": 1339143541.52,
+   "price": 38.61,
+   "change_pct": 5.06,
+   "quote_volume": 1470699167.21,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -777,14 +770,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1891219
+   "trade_count": 2039349
   },
   {
    "symbol": "SOLUSDT",
    "base": "SOL",
-   "price": 71.35,
-   "change_pct": 1.41,
-   "quote_volume": 1237426580.95,
+   "price": 72.05,
+   "change_pct": 2.1,
+   "quote_volume": 1266193168.73,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -803,14 +796,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540120"
     }
    ],
-   "trade_count": 1690950
+   "trade_count": 1728746
   },
   {
    "symbol": "XAUUSDT",
    "base": "XAU",
-   "price": 3678.01,
-   "change_pct": 0.33,
-   "quote_volume": 1010957661.11,
+   "price": 3675.67,
+   "change_pct": 0.29,
+   "quote_volume": 1115452926.83,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -818,14 +811,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 756049
+   "trade_count": 861275
   },
   {
    "symbol": "SKHYNIXUSDT",
    "base": "SKHYNIX",
-   "price": 884.56,
-   "change_pct": 5.19,
-   "quote_volume": 896656980.24,
+   "price": 902.06,
+   "change_pct": 6.48,
+   "quote_volume": 1064530390.03,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -833,14 +826,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1627648
+   "trade_count": 1816134
   },
   {
    "symbol": "SNDKUSDT",
    "base": "SNDK",
-   "price": 89.89,
-   "change_pct": 5.06,
-   "quote_volume": 697230880.78,
+   "price": 89.97,
+   "change_pct": 4.53,
+   "quote_volume": 760610678.34,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -848,14 +841,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1717415
+   "trade_count": 1853961
   },
   {
    "symbol": "NVDAUSDT",
    "base": "NVDA",
-   "price": 149.74,
-   "change_pct": 0.93,
-   "quote_volume": 646825055.78,
+   "price": 150.19,
+   "change_pct": 0.81,
+   "quote_volume": 701981602.62,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -863,16 +856,16 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1226598
+   "trade_count": 1311569
   }
  ],
  "oi_leaders": [
   {
    "symbol": "BTCUSDT",
    "base": "BTC",
-   "price": 59971.9,
-   "change_pct": 1.31,
-   "quote_volume": 10771759723.82,
+   "price": 60449.9,
+   "change_pct": 1.85,
+   "quote_volume": 11061290643.3,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -891,16 +884,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540203"
     }
    ],
-   "trade_count": 4259100,
-   "open_interest_usd": 5994231886.03,
-   "open_interest": 99950.675
+   "trade_count": 4455045,
+   "open_interest_usd": 6049107484.49,
+   "open_interest": 100068.114
   },
   {
    "symbol": "ETHUSDT",
    "base": "ETH",
-   "price": 1654.79,
-   "change_pct": 0.85,
-   "quote_volume": 6592703823.8,
+   "price": 1675.0,
+   "change_pct": 1.79,
+   "quote_volume": 6813724901.78,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -919,16 +912,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540195"
     }
    ],
-   "trade_count": 5221607,
-   "open_interest_usd": 3959155876.84,
-   "open_interest": 2392542.786
+   "trade_count": 5461697,
+   "open_interest_usd": 4012213636.87,
+   "open_interest": 2395351.425
   },
   {
    "symbol": "SOLUSDT",
    "base": "SOL",
-   "price": 71.35,
-   "change_pct": 1.41,
-   "quote_volume": 1237426580.95,
+   "price": 72.05,
+   "change_pct": 2.1,
+   "quote_volume": 1266193168.73,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -947,16 +940,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540120"
     }
    ],
-   "trade_count": 1690950,
-   "open_interest_usd": 533371781.38,
-   "open_interest": 7475427.91
+   "trade_count": 1728746,
+   "open_interest_usd": 539658346.03,
+   "open_interest": 7490053.38
   },
   {
    "symbol": "SPCXUSDT",
    "base": "SPCX",
-   "price": 133.45,
-   "change_pct": 0.29,
-   "quote_volume": 181158415.88,
+   "price": 133.58,
+   "change_pct": 0.37,
+   "quote_volume": 190649727.9,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -964,16 +957,16 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 307366,
-   "open_interest_usd": 472662466.09,
-   "open_interest": 3541869.36
+   "trade_count": 325394,
+   "open_interest_usd": 472154118.82,
+   "open_interest": 3534616.85
   },
   {
    "symbol": "SOXLUSDT",
    "base": "SOXL",
-   "price": 38.39,
-   "change_pct": 5.79,
-   "quote_volume": 1339143541.52,
+   "price": 38.61,
+   "change_pct": 5.06,
+   "quote_volume": 1470699167.21,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -981,33 +974,16 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1891219,
-   "open_interest_usd": 437546739.2,
-   "open_interest": 11397414.41
-  },
-  {
-   "symbol": "XAUUSDT",
-   "base": "XAU",
-   "price": 3678.01,
-   "change_pct": 0.33,
-   "quote_volume": 1010957661.11,
-   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 756049,
-   "open_interest_usd": 389700092.22,
-   "open_interest": 105954.06
+   "trade_count": 2039349,
+   "open_interest_usd": 432423471.44,
+   "open_interest": 11199779.11
   },
   {
    "symbol": "ZECUSDT",
    "base": "ZEC",
-   "price": 769.25,
-   "change_pct": 7.12,
-   "quote_volume": 1639138379.66,
+   "price": 768.17,
+   "change_pct": 5.34,
+   "quote_volume": 1651397434.63,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -1021,16 +997,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540024"
     }
    ],
-   "trade_count": 5074234,
-   "open_interest_usd": 387833220.97,
-   "open_interest": 504170.583
+   "trade_count": 5176959,
+   "open_interest_usd": 388781339.42,
+   "open_interest": 506113.672
   },
   {
-   "symbol": "NVDAUSDT",
-   "base": "NVDA",
-   "price": 149.74,
-   "change_pct": 0.93,
-   "quote_volume": 646825055.78,
+   "symbol": "XAUUSDT",
+   "base": "XAU",
+   "price": 3675.67,
+   "change_pct": 0.29,
+   "quote_volume": 1115452926.83,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -1038,16 +1014,33 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1226598,
-   "open_interest_usd": 327901971.21,
-   "open_interest": 2189808.81
+   "trade_count": 861275,
+   "open_interest_usd": 386910834.56,
+   "open_interest": 105262.669
+  },
+  {
+   "symbol": "NVDAUSDT",
+   "base": "NVDA",
+   "price": 150.19,
+   "change_pct": 0.81,
+   "quote_volume": 701981602.62,
+   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
+   "factors": [
+    {
+     "kind": "fallback",
+     "text": "未找到明确消息，疑似资金/情绪驱动"
+    }
+   ],
+   "trade_count": 1311569,
+   "open_interest_usd": 320354498.02,
+   "open_interest": 2132994.86
   },
   {
    "symbol": "BNBUSDT",
    "base": "BNB",
-   "price": 555.22,
-   "change_pct": 0.65,
-   "quote_volume": 251544165.36,
+   "price": 559.59,
+   "change_pct": 1.45,
+   "quote_volume": 246932002.58,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -1061,16 +1054,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540038"
     }
    ],
-   "trade_count": 831783,
-   "open_interest_usd": 280646015.14,
-   "open_interest": 505468.13
+   "trade_count": 850637,
+   "open_interest_usd": 283402184.29,
+   "open_interest": 506446.12
   },
   {
    "symbol": "HYPEUSDT",
    "base": "HYPE",
-   "price": 64.832,
-   "change_pct": 4.13,
-   "quote_volume": 632448870.94,
+   "price": 66.304,
+   "change_pct": 5.86,
+   "quote_volume": 662229203.81,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -1089,9 +1082,9 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/540143"
     }
    ],
-   "trade_count": 2141172,
-   "open_interest_usd": 269130236.64,
-   "open_interest": 4151194.42
+   "trade_count": 2249705,
+   "open_interest_usd": 278764389.62,
+   "open_interest": 4204337.44
   }
  ],
  "oi_available": true,
