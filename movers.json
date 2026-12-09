@@ -1,6 +1,6 @@
 {
- "updated": 1796792875,
- "updated_utc8": "2026-12-09 13:07:55",
+ "updated": 1796796659,
+ "updated_utc8": "2026-12-09 14:10:59",
  "price_source": "fapi_usdt_perp",
  "market": "usdt_perpetual",
  "min_quote_volume_usd": 5000000,
@@ -10,70 +10,109 @@
   {
    "symbol": "EDENUSDT",
    "base": "EDEN",
-   "price": 0.09632,
-   "change_pct": 85.37,
-   "quote_volume": 671209669.28,
+   "price": 0.10123,
+   "change_pct": 82.23,
+   "quote_volume": 692358325.1,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
+     "kind": "news",
+     "text": "EDEN 大幅上涨后价值数百万美元代币转进 KuCoin",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544674"
+    },
+    {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 8.7 倍（约 $671.2M vs 均 $76.9M）"
+     "text": "24h 成交额约为近7日日均的 9.0 倍（约 $692.4M vs 均 $76.9M）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 784.7%"
     }
    ],
-   "trade_count": 9372794
+   "trade_count": 9677507
   },
   {
    "symbol": "PORTALUSDT",
    "base": "PORTAL",
-   "price": 0.01787,
-   "change_pct": 60.12,
-   "quote_volume": 66182498.79,
+   "price": 0.01796,
+   "change_pct": 59.79,
+   "quote_volume": 68400970.13,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 2.8 倍（约 $66.2M vs 均 $24.0M）"
+     "text": "24h 成交额约为近7日日均的 2.8 倍（约 $68.4M vs 均 $24.0M）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 108.5%"
     }
    ],
-   "trade_count": 910356
+   "trade_count": 927711
   },
   {
    "symbol": "TRUSTUSDT",
    "base": "TRUST",
-   "price": 0.07268,
-   "change_pct": 55.23,
-   "quote_volume": 109090812.32,
+   "price": 0.0735,
+   "change_pct": 57.05,
+   "quote_volume": 115985121.8,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 8.9 倍（约 $109.1M vs 均 $12.2M）"
-    },
-    {
-     "kind": "futures",
-     "text": "资金费率 0.013%（多头支付费率，或反映合约侧情绪）"
+     "text": "24h 成交额约为近7日日均的 9.5 倍（约 $116.0M vs 均 $12.2M）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 279.4%"
     }
    ],
-   "trade_count": 1664860
+   "trade_count": 1764774
+  },
+  {
+   "symbol": "AGTUSDT",
+   "base": "AGT",
+   "price": 0.04388,
+   "change_pct": 38.95,
+   "quote_volume": 35178480.96,
+   "direction_note": "短线偏强，结合下方因素判断持续性。",
+   "factors": [
+    {
+     "kind": "futures",
+     "text": "资金费率 0.041%（多头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 28.2%"
+    }
+   ],
+   "trade_count": 523743
+  },
+  {
+   "symbol": "BANUSDT",
+   "base": "BAN",
+   "price": 0.05072,
+   "change_pct": 32.98,
+   "quote_volume": 28807204.36,
+   "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
+   "factors": [
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 5.3 倍（约 $28.8M vs 均 $5.5M）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 55.5%"
+    }
+   ],
+   "trade_count": 516407
   },
   {
    "symbol": "STARUSDT",
    "base": "STAR",
-   "price": 0.0357,
-   "change_pct": 47.83,
-   "quote_volume": 42085793.58,
+   "price": 0.03161,
+   "change_pct": 29.07,
+   "quote_volume": 44821364.01,
    "direction_note": "涨幅与近期利好新闻方向一致，注意短线过热。",
    "factors": [
     {
@@ -83,90 +122,48 @@
     },
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 6.1 倍（约 $42.1M vs 均 $6.9M）"
+     "text": "24h 成交额约为近7日日均的 6.5 倍（约 $44.8M vs 均 $6.9M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 0.028%（多头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.035%（多头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 110.3%"
     }
    ],
-   "trade_count": 798073
-  },
-  {
-   "symbol": "AGTUSDT",
-   "base": "AGT",
-   "price": 0.04307,
-   "change_pct": 35.87,
-   "quote_volume": 31738790.87,
-   "direction_note": "短线偏强，结合下方因素判断持续性。",
-   "factors": [
-    {
-     "kind": "futures",
-     "text": "资金费率 0.037%（多头支付费率，或反映合约侧情绪）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 28.2%"
-    }
-   ],
-   "trade_count": 480779
-  },
-  {
-   "symbol": "BANUSDT",
-   "base": "BAN",
-   "price": 0.04962,
-   "change_pct": 31.83,
-   "quote_volume": 28143053.42,
-   "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
-   "factors": [
-    {
-     "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 5.1 倍（约 $28.1M vs 均 $5.5M）"
-    },
-    {
-     "kind": "futures",
-     "text": "资金费率 0.010%（多头支付费率，或反映合约侧情绪）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 55.5%"
-    }
-   ],
-   "trade_count": 502091
+   "trade_count": 847031
   },
   {
    "symbol": "KATUSDT",
    "base": "KAT",
-   "price": 0.002821,
-   "change_pct": 30.3,
-   "quote_volume": 15860206.86,
+   "price": 0.002762,
+   "change_pct": 27.11,
+   "quote_volume": 21211669.65,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 8.4 倍（约 $15.9M vs 均 $1.9M）"
+     "text": "24h 成交额约为近7日日均的 11.2 倍（约 $21.2M vs 均 $1.9M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 -0.703%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -1.126%（空头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 5.5%"
     }
    ],
-   "trade_count": 214789
+   "trade_count": 272747
   },
   {
    "symbol": "FRHCUSDT",
    "base": "FRHC",
-   "price": 171.3,
-   "change_pct": 21.65,
-   "quote_volume": 6856243.42,
+   "price": 170.93,
+   "change_pct": 21.61,
+   "quote_volume": 6939803.17,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -186,84 +183,112 @@
     },
     {
      "kind": "futures",
-     "text": "资金费率 -0.091%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.184%（空头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 76.9%"
     }
    ],
-   "trade_count": 117742
+   "trade_count": 119228
   },
   {
-   "symbol": "ZESTUSDT",
-   "base": "ZEST",
-   "price": 0.12672,
-   "change_pct": 20.65,
-   "quote_volume": 15910570.72,
+   "symbol": "TAKEUSDT",
+   "base": "TAKE",
+   "price": 0.04609,
+   "change_pct": 20.91,
+   "quote_volume": 22660600.88,
+   "direction_note": "涨幅与近期利好新闻方向一致，注意短线过热。",
+   "factors": [
+    {
+     "kind": "news",
+     "text": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins · (网络升级) · [利好]",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618"
+    },
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 2.1 倍（约 $22.7M vs 均 $10.6M）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 24.1%"
+    }
+   ],
+   "trade_count": 506309
+  },
+  {
+   "symbol": "LYNUSDT",
+   "base": "LYN",
+   "price": 0.01972,
+   "change_pct": 19.59,
+   "quote_volume": 13721428.62,
    "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
    "factors": [
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 5.1 倍（约 $15.9M vs 均 $3.1M）"
+     "text": "24h 成交额约为近7日日均的 2.1 倍（约 $13.7M vs 均 $6.6M）"
     },
     {
      "kind": "futures",
-     "text": "资金费率 0.055%（多头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.152%（多头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 33.4%"
+     "text": "合约持仓（OI）近1日增仓约 19.9%"
     }
    ],
-   "trade_count": 368769
-  },
-  {
-   "symbol": "BMTUSDT",
-   "base": "BMT",
-   "price": 0.01499,
-   "change_pct": 20.5,
-   "quote_volume": 6761692.63,
-   "direction_note": "放量大涨，可能有消息或资金推动，追高风险较高。",
-   "factors": [
-    {
-     "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 2.4 倍（约 $6.8M vs 均 $2.8M）"
-    },
-    {
-     "kind": "futures",
-     "text": "资金费率 -0.195%（空头支付费率，或反映合约侧情绪）"
-    }
-   ],
-   "trade_count": 152171
+   "trade_count": 267895
   }
  ],
  "losers": [
   {
    "symbol": "POWERUSDT",
    "base": "POWER",
-   "price": 0.08847,
-   "change_pct": -39.66,
-   "quote_volume": 148599848.47,
+   "price": 0.08989,
+   "change_pct": -36.1,
+   "quote_volume": 140357316.26,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "futures",
-     "text": "资金费率 0.070%（多头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 0.083%（多头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日减仓约 25.2%"
     }
    ],
-   "trade_count": 4906746
+   "trade_count": 4698908
+  },
+  {
+   "symbol": "ZETAUSDT",
+   "base": "ZETA",
+   "price": 0.05644,
+   "change_pct": -24.0,
+   "quote_volume": 1269173815.73,
+   "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
+   "factors": [
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 5.2 倍（约 $1269.2M vs 均 $242.0M）"
+    },
+    {
+     "kind": "futures",
+     "text": "资金费率 -2.000%（空头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日增仓约 32.3%"
+    }
+   ],
+   "trade_count": 16949980
   },
   {
    "symbol": "STRKUSDT",
    "base": "STRK",
-   "price": 0.04537,
-   "change_pct": -27.44,
-   "quote_volume": 276370901.85,
+   "price": 0.04597,
+   "change_pct": -23.06,
+   "quote_volume": 256329151.27,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -287,17 +312,21 @@
     },
     {
      "kind": "futures",
+     "text": "资金费率 -0.012%（空头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
      "text": "合约持仓（OI）近1日减仓约 7.7%"
     }
    ],
-   "trade_count": 2728243
+   "trade_count": 2524968
   },
   {
    "symbol": "BLESSUSDT",
    "base": "BLESS",
-   "price": 0.015041,
-   "change_pct": -23.42,
-   "quote_volume": 84203728.04,
+   "price": 0.015043,
+   "change_pct": -18.55,
+   "quote_volume": 69633332.89,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -305,14 +334,75 @@
      "text": "合约持仓（OI）近1日减仓约 24.7%"
     }
    ],
-   "trade_count": 1532393
+   "trade_count": 1271795
+  },
+  {
+   "symbol": "BBUSDT",
+   "base": "BB",
+   "price": 0.003925,
+   "change_pct": -17.04,
+   "quote_volume": 30364208.61,
+   "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
+   "factors": [
+    {
+     "kind": "volume",
+     "text": "24h 成交额约为近7日日均的 1.5 倍（约 $30.4M vs 均 $19.7M）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日减仓约 29.7%"
+    }
+   ],
+   "trade_count": 694441
+  },
+  {
+   "symbol": "BTWUSDT",
+   "base": "BTW",
+   "price": 1.9175,
+   "change_pct": -16.3,
+   "quote_volume": 123257510.85,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "factors": [
+    {
+     "kind": "event",
+     "text": "事件库：代币解锁 2026-12-02 16:00，约流通 3.49070837%"
+    },
+    {
+     "kind": "futures",
+     "text": "资金费率 -0.165%（空头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日减仓约 23.5%"
+    }
+   ],
+   "trade_count": 2429081
+  },
+  {
+   "symbol": "CKBUSDT",
+   "base": "CKB",
+   "price": 0.0013738,
+   "change_pct": -16.03,
+   "quote_volume": 39959960.68,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "factors": [
+    {
+     "kind": "futures",
+     "text": "资金费率 -0.151%（空头支付费率，或反映合约侧情绪）"
+    },
+    {
+     "kind": "futures",
+     "text": "合约持仓（OI）近1日减仓约 4.3%"
+    }
+   ],
+   "trade_count": 1061495
   },
   {
    "symbol": "MOVRUSDT",
    "base": "MOVR",
-   "price": 0.4643,
-   "change_pct": -20.37,
-   "quote_volume": 34436337.95,
+   "price": 0.4764,
+   "change_pct": -15.88,
+   "quote_volume": 33556845.27,
    "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
@@ -322,21 +412,21 @@
     },
     {
      "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 3.9 倍（约 $34.4M vs 均 $8.9M）"
+     "text": "24h 成交额约为近7日日均的 3.8 倍（约 $33.6M vs 均 $8.9M）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日增仓约 19.9%"
     }
    ],
-   "trade_count": 701211
+   "trade_count": 674377
   },
   {
    "symbol": "ZKUSDT",
    "base": "ZK",
-   "price": 0.005986,
-   "change_pct": -18.95,
-   "quote_volume": 23640068.97,
+   "price": 0.005945,
+   "change_pct": -15.84,
+   "quote_volume": 19496332.4,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -344,155 +434,87 @@
      "text": "合约持仓（OI）近1日增仓约 9.0%"
     }
    ],
-   "trade_count": 374134
+   "trade_count": 313169
   },
   {
    "symbol": "ALGOUSDT",
    "base": "ALGO",
-   "price": 0.09325,
-   "change_pct": -16.59,
-   "quote_volume": 76657708.47,
+   "price": 0.0934,
+   "change_pct": -15.51,
+   "quote_volume": 73553507.9,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "futures",
-     "text": "资金费率 -0.013%（空头支付费率，或反映合约侧情绪）"
+     "text": "资金费率 -0.018%（空头支付费率，或反映合约侧情绪）"
     },
     {
      "kind": "futures",
      "text": "合约持仓（OI）近1日减仓约 3.6%"
     }
    ],
-   "trade_count": 1049603
-  },
-  {
-   "symbol": "BBUSDT",
-   "base": "BB",
-   "price": 0.004008,
-   "change_pct": -15.64,
-   "quote_volume": 35164642.1,
-   "direction_note": "放量下跌，警惕恐慌抛售或杠杆清算。",
-   "factors": [
-    {
-     "kind": "volume",
-     "text": "24h 成交额约为近7日日均的 1.8 倍（约 $35.2M vs 均 $19.7M）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日减仓约 29.7%"
-    }
-   ],
-   "trade_count": 790182
-  },
-  {
-   "symbol": "CKBUSDT",
-   "base": "CKB",
-   "price": 0.0013654,
-   "change_pct": -14.6,
-   "quote_volume": 42208774.37,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
-   "factors": [
-    {
-     "kind": "futures",
-     "text": "资金费率 -0.174%（空头支付费率，或反映合约侧情绪）"
-    },
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日减仓约 4.3%"
-    }
-   ],
-   "trade_count": 1146904
-  },
-  {
-   "symbol": "SNXXUSDT",
-   "base": "SNXX",
-   "price": 15.358,
-   "change_pct": -12.2,
-   "quote_volume": 227722379.62,
-   "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 1137179
-  },
-  {
-   "symbol": "SOXLUSDT",
-   "base": "SOXL",
-   "price": 31.13,
-   "change_pct": -12.11,
-   "quote_volume": 3024387154.49,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
-   "factors": [
-    {
-     "kind": "futures",
-     "text": "合约持仓（OI）近1日增仓约 10.5%"
-    }
-   ],
-   "trade_count": 3293633
+   "trade_count": 1011098
   }
  ],
  "hot": [
   {
    "symbol": "BTCUSDT",
    "base": "BTC",
-   "price": 47508.6,
-   "change_pct": 0.64,
-   "quote_volume": 13869320705.43,
-   "direction_note": "短线偏强，结合下方因素判断持续性。",
-   "factors": [
-    {
-     "kind": "news",
-     "text": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin · (巨鲸/爆仓)",
-     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
-    },
-    {
-     "kind": "news",
-     "text": "Kairos Research ：比特币早期矿工再转移 50 枚 BTC ，仍有 1,700 枚 BTC 未动",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544653"
-    },
-    {
-     "kind": "news",
-     "text": "Adam Back 调侃《经济学人》比特币死亡论",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544638"
-    }
-   ],
-   "trade_count": 7645400
-  },
-  {
-   "symbol": "ETHUSDT",
-   "base": "ETH",
-   "price": 1421.55,
-   "change_pct": -1.48,
-   "quote_volume": 6386920902.1,
+   "price": 47500.0,
+   "change_pct": -0.04,
+   "quote_volume": 13610454898.3,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "news",
-     "text": "新建地址 6 小时前从 Kraken 提取 5000 枚 ETH ，价值 720 万美元",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544630"
+     "text": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outlin · (网络升级) · [利好]",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620"
     },
     {
      "kind": "news",
-     "text": "某巨鲸向 Coinbase 充值 5000 枚 ETH ，疑似卖出 · (巨鲸/爆仓)",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544626"
+     "text": "比特币现货 ETF 昨日总净流入 4.18 亿美元，富达 (Fidelity ） ETF FBTC 净流入 2.98 亿美元居首 · (ETF资金流) · [利好]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544670"
     },
     {
      "kind": "news",
-     "text": "2016年ETH巨鲸时隔一年疑似再次抛售5000枚ETH，约合719万美元 · (巨鲸/爆仓)",
-     "url": "https://www.panewslab.com/zh/articles/01a258ab-cbbe-749e-8108-c088e39c8716"
+     "text": "数据：早期比特币矿工自12月3日以来共转移1.93万枚BTC，尚未流入交易所",
+     "url": "https://www.panewslab.com/zh/articles/01a25934-6b49-764d-9eaf-30d987eb2882"
     }
    ],
-   "trade_count": 6817020
+   "trade_count": 7506943
+  },
+  {
+   "symbol": "ETHUSDT",
+   "base": "ETH",
+   "price": 1418.37,
+   "change_pct": -2.15,
+   "quote_volume": 6336022604.55,
+   "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
+   "factors": [
+    {
+     "kind": "news",
+     "text": "EDEN 大幅上涨后价值数百万美元代币转进 KuCoin",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544674"
+    },
+    {
+     "kind": "news",
+     "text": "Cyber L2将于2027年1月11日停止运行",
+     "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792"
+    },
+    {
+     "kind": "news",
+     "text": "以太坊现货 ETF 昨日总净流出 1040.33 万美元，持续 17 日净流出 · (ETF资金流) · [利空]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544671"
+    }
+   ],
+   "trade_count": 6752670
   },
   {
    "symbol": "SOXLUSDT",
    "base": "SOXL",
-   "price": 31.13,
-   "change_pct": -12.11,
-   "quote_volume": 3024387154.49,
+   "price": 30.78,
+   "change_pct": -14.17,
+   "quote_volume": 3002364193.11,
    "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
    "factors": [
     {
@@ -500,14 +522,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 3293633
+   "trade_count": 3278664
   },
   {
    "symbol": "XAUUSDT",
    "base": "XAU",
-   "price": 3778.34,
-   "change_pct": -0.11,
-   "quote_volume": 2106299801.16,
+   "price": 3760.2,
+   "change_pct": -0.71,
+   "quote_volume": 2152090936.75,
    "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
    "factors": [
     {
@@ -515,14 +537,29 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1537294
+   "trade_count": 1531915
+  },
+  {
+   "symbol": "ZETAUSDT",
+   "base": "ZETA",
+   "price": 0.05644,
+   "change_pct": -24.0,
+   "quote_volume": 1269173815.73,
+   "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
+   "factors": [
+    {
+     "kind": "fallback",
+     "text": "未找到明确消息，疑似资金/情绪驱动"
+    }
+   ],
+   "trade_count": 16949980
   },
   {
    "symbol": "NVDAUSDT",
    "base": "NVDA",
-   "price": 128.85,
-   "change_pct": -3.38,
-   "quote_volume": 1394503080.54,
+   "price": 128.99,
+   "change_pct": -3.53,
+   "quote_volume": 1398674623.56,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -541,14 +578,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/543783"
     }
    ],
-   "trade_count": 2080423
+   "trade_count": 2084490
   },
   {
    "symbol": "SNDKUSDT",
    "base": "SNDK",
-   "price": 87.23,
-   "change_pct": -6.4,
-   "quote_volume": 1294470319.14,
+   "price": 86.8,
+   "change_pct": -7.29,
+   "quote_volume": 1270799942.75,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -567,70 +604,56 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/543822"
     }
    ],
-   "trade_count": 2512779
-  },
-  {
-   "symbol": "ZETAUSDT",
-   "base": "ZETA",
-   "price": 0.06372,
-   "change_pct": 4.13,
-   "quote_volume": 1304823255.79,
-   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 17062487
+   "trade_count": 2492888
   },
   {
    "symbol": "SOLUSDT",
    "base": "SOL",
-   "price": 59.44,
-   "change_pct": -0.22,
-   "quote_volume": 1304574773.8,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "price": 59.59,
+   "change_pct": -0.42,
+   "quote_volume": 1294941404.93,
+   "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
      "kind": "news",
-     "text": "FTX/Alameda Research地址将25.8万枚SOL转入币安，价值1565万美元 · (巨鲸/爆仓)",
-     "url": "https://www.panewslab.com/zh/articles/01a25862-0a35-728b-a63c-74bdf3584df2"
+     "text": "Cyber L2将于2027年1月11日停止运行",
+     "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792"
     },
     {
      "kind": "news",
-     "text": "GMX：Solana部署遭套利攻击，净损失约42万美元",
-     "url": "https://www.panewslab.com/zh/articles/01a25832-5910-7728-86f4-8689492df282"
+     "text": "Proto 完成 500 万美元种子轮融资， Multicoin Capital 领投",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544666"
     },
     {
      "kind": "news",
-     "text": "后量子签名测试已取得进展， Solana 有望提前完成安全升级 · (网络升级) · [利好]",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544555"
+     "text": "美国 SOL 现货 ETF 单日总净流出 1221.53 万美元 · (ETF资金流) · [利空]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544659"
     }
    ],
-   "trade_count": 1773284
+   "trade_count": 1755867
   },
   {
    "symbol": "EDENUSDT",
    "base": "EDEN",
-   "price": 0.09632,
-   "change_pct": 85.37,
-   "quote_volume": 671209669.28,
-   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
+   "price": 0.10123,
+   "change_pct": 82.23,
+   "quote_volume": 692358325.1,
+   "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
+     "kind": "news",
+     "text": "EDEN 大幅上涨后价值数百万美元代币转进 KuCoin",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544674"
     }
    ],
-   "trade_count": 9372794
+   "trade_count": 9677507
   },
   {
    "symbol": "SOXSUSDT",
    "base": "SOXS",
-   "price": 56.11,
-   "change_pct": 13.84,
-   "quote_volume": 986721379.26,
+   "price": 56.66,
+   "change_pct": 16.56,
+   "quote_volume": 985193529.76,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -638,68 +661,68 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1798989
+   "trade_count": 1790808
   }
  ],
  "volume_leaders": [
   {
    "symbol": "BTCUSDT",
    "base": "BTC",
-   "price": 47508.6,
-   "change_pct": 0.64,
-   "quote_volume": 13869320705.43,
-   "direction_note": "短线偏强，结合下方因素判断持续性。",
-   "factors": [
-    {
-     "kind": "news",
-     "text": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin · (巨鲸/爆仓)",
-     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
-    },
-    {
-     "kind": "news",
-     "text": "Kairos Research ：比特币早期矿工再转移 50 枚 BTC ，仍有 1,700 枚 BTC 未动",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544653"
-    },
-    {
-     "kind": "news",
-     "text": "Adam Back 调侃《经济学人》比特币死亡论",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544638"
-    }
-   ],
-   "trade_count": 7645400
-  },
-  {
-   "symbol": "ETHUSDT",
-   "base": "ETH",
-   "price": 1421.55,
-   "change_pct": -1.48,
-   "quote_volume": 6386920902.1,
+   "price": 47500.0,
+   "change_pct": -0.04,
+   "quote_volume": 13610454898.3,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "news",
-     "text": "新建地址 6 小时前从 Kraken 提取 5000 枚 ETH ，价值 720 万美元",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544630"
+     "text": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outlin · (网络升级) · [利好]",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620"
     },
     {
      "kind": "news",
-     "text": "某巨鲸向 Coinbase 充值 5000 枚 ETH ，疑似卖出 · (巨鲸/爆仓)",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544626"
+     "text": "比特币现货 ETF 昨日总净流入 4.18 亿美元，富达 (Fidelity ） ETF FBTC 净流入 2.98 亿美元居首 · (ETF资金流) · [利好]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544670"
     },
     {
      "kind": "news",
-     "text": "2016年ETH巨鲸时隔一年疑似再次抛售5000枚ETH，约合719万美元 · (巨鲸/爆仓)",
-     "url": "https://www.panewslab.com/zh/articles/01a258ab-cbbe-749e-8108-c088e39c8716"
+     "text": "数据：早期比特币矿工自12月3日以来共转移1.93万枚BTC，尚未流入交易所",
+     "url": "https://www.panewslab.com/zh/articles/01a25934-6b49-764d-9eaf-30d987eb2882"
     }
    ],
-   "trade_count": 6817020
+   "trade_count": 7506943
+  },
+  {
+   "symbol": "ETHUSDT",
+   "base": "ETH",
+   "price": 1418.37,
+   "change_pct": -2.15,
+   "quote_volume": 6336022604.55,
+   "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
+   "factors": [
+    {
+     "kind": "news",
+     "text": "EDEN 大幅上涨后价值数百万美元代币转进 KuCoin",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544674"
+    },
+    {
+     "kind": "news",
+     "text": "Cyber L2将于2027年1月11日停止运行",
+     "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792"
+    },
+    {
+     "kind": "news",
+     "text": "以太坊现货 ETF 昨日总净流出 1040.33 万美元，持续 17 日净流出 · (ETF资金流) · [利空]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544671"
+    }
+   ],
+   "trade_count": 6752670
   },
   {
    "symbol": "SOXLUSDT",
    "base": "SOXL",
-   "price": 31.13,
-   "change_pct": -12.11,
-   "quote_volume": 3024387154.49,
+   "price": 30.78,
+   "change_pct": -14.17,
+   "quote_volume": 3002364193.11,
    "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
    "factors": [
     {
@@ -707,14 +730,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 3293633
+   "trade_count": 3278664
   },
   {
    "symbol": "XAUUSDT",
    "base": "XAU",
-   "price": 3778.34,
-   "change_pct": -0.11,
-   "quote_volume": 2106299801.16,
+   "price": 3760.2,
+   "change_pct": -0.71,
+   "quote_volume": 2152090936.75,
    "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
    "factors": [
     {
@@ -722,14 +745,14 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1537294
+   "trade_count": 1531915
   },
   {
    "symbol": "NVDAUSDT",
    "base": "NVDA",
-   "price": 128.85,
-   "change_pct": -3.38,
-   "quote_volume": 1394503080.54,
+   "price": 128.99,
+   "change_pct": -3.53,
+   "quote_volume": 1398674623.56,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -748,55 +771,40 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/543783"
     }
    ],
-   "trade_count": 2080423
-  },
-  {
-   "symbol": "ZETAUSDT",
-   "base": "ZETA",
-   "price": 0.06372,
-   "change_pct": 4.13,
-   "quote_volume": 1304823255.79,
-   "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 17062487
+   "trade_count": 2084490
   },
   {
    "symbol": "SOLUSDT",
    "base": "SOL",
-   "price": 59.44,
-   "change_pct": -0.22,
-   "quote_volume": 1304574773.8,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "price": 59.59,
+   "change_pct": -0.42,
+   "quote_volume": 1294941404.93,
+   "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
      "kind": "news",
-     "text": "FTX/Alameda Research地址将25.8万枚SOL转入币安，价值1565万美元 · (巨鲸/爆仓)",
-     "url": "https://www.panewslab.com/zh/articles/01a25862-0a35-728b-a63c-74bdf3584df2"
+     "text": "Cyber L2将于2027年1月11日停止运行",
+     "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792"
     },
     {
      "kind": "news",
-     "text": "GMX：Solana部署遭套利攻击，净损失约42万美元",
-     "url": "https://www.panewslab.com/zh/articles/01a25832-5910-7728-86f4-8689492df282"
+     "text": "Proto 完成 500 万美元种子轮融资， Multicoin Capital 领投",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544666"
     },
     {
      "kind": "news",
-     "text": "后量子签名测试已取得进展， Solana 有望提前完成安全升级 · (网络升级) · [利好]",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544555"
+     "text": "美国 SOL 现货 ETF 单日总净流出 1221.53 万美元 · (ETF资金流) · [利空]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544659"
     }
    ],
-   "trade_count": 1773284
+   "trade_count": 1755867
   },
   {
    "symbol": "SNDKUSDT",
    "base": "SNDK",
-   "price": 87.23,
-   "change_pct": -6.4,
-   "quote_volume": 1294470319.14,
+   "price": 86.8,
+   "change_pct": -7.29,
+   "quote_volume": 1270799942.75,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -815,14 +823,29 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/543822"
     }
    ],
-   "trade_count": 2512779
+   "trade_count": 2492888
+  },
+  {
+   "symbol": "ZETAUSDT",
+   "base": "ZETA",
+   "price": 0.05644,
+   "change_pct": -24.0,
+   "quote_volume": 1269173815.73,
+   "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
+   "factors": [
+    {
+     "kind": "fallback",
+     "text": "未找到明确消息，疑似资金/情绪驱动"
+    }
+   ],
+   "trade_count": 16949980
   },
   {
    "symbol": "ZECUSDT",
    "base": "ZEC",
-   "price": 750.89,
-   "change_pct": -2.37,
-   "quote_volume": 1074213855.48,
+   "price": 755.13,
+   "change_pct": -2.57,
+   "quote_volume": 1058619196.46,
    "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
@@ -841,14 +864,14 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/544568"
     }
    ],
-   "trade_count": 4682079
+   "trade_count": 4609104
   },
   {
    "symbol": "SOXSUSDT",
    "base": "SOXS",
-   "price": 56.11,
-   "change_pct": 13.84,
-   "quote_volume": 986721379.26,
+   "price": 56.66,
+   "change_pct": 16.56,
+   "quote_volume": 985193529.76,
    "direction_note": "偏多但缺乏明确催化剂，更像资金/情绪推动。",
    "factors": [
     {
@@ -856,100 +879,100 @@
      "text": "未找到明确消息，疑似资金/情绪驱动"
     }
    ],
-   "trade_count": 1798989
+   "trade_count": 1790808
   }
  ],
  "oi_leaders": [
   {
    "symbol": "BTCUSDT",
    "base": "BTC",
-   "price": 47508.6,
-   "change_pct": 0.64,
-   "quote_volume": 13869320705.43,
-   "direction_note": "短线偏强，结合下方因素判断持续性。",
+   "price": 47500.0,
+   "change_pct": -0.04,
+   "quote_volume": 13610454898.3,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
      "kind": "news",
-     "text": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin · (巨鲸/爆仓)",
-     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+     "text": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outlin · (网络升级) · [利好]",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620"
     },
     {
      "kind": "news",
-     "text": "Kairos Research ：比特币早期矿工再转移 50 枚 BTC ，仍有 1,700 枚 BTC 未动",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544653"
+     "text": "比特币现货 ETF 昨日总净流入 4.18 亿美元，富达 (Fidelity ） ETF FBTC 净流入 2.98 亿美元居首 · (ETF资金流) · [利好]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544670"
     },
     {
      "kind": "news",
-     "text": "Adam Back 调侃《经济学人》比特币死亡论",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544638"
+     "text": "数据：早期比特币矿工自12月3日以来共转移1.93万枚BTC，尚未流入交易所",
+     "url": "https://www.panewslab.com/zh/articles/01a25934-6b49-764d-9eaf-30d987eb2882"
     }
    ],
-   "trade_count": 7645400,
-   "open_interest_usd": 5184253402.81,
-   "open_interest": 109122.42
+   "trade_count": 7506943,
+   "open_interest_usd": 5196149735.0,
+   "open_interest": 109392.626
   },
   {
    "symbol": "ETHUSDT",
    "base": "ETH",
-   "price": 1421.55,
-   "change_pct": -1.48,
-   "quote_volume": 6386920902.1,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "price": 1418.37,
+   "change_pct": -2.15,
+   "quote_volume": 6336022604.55,
+   "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
      "kind": "news",
-     "text": "新建地址 6 小时前从 Kraken 提取 5000 枚 ETH ，价值 720 万美元",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544630"
+     "text": "EDEN 大幅上涨后价值数百万美元代币转进 KuCoin",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544674"
     },
     {
      "kind": "news",
-     "text": "某巨鲸向 Coinbase 充值 5000 枚 ETH ，疑似卖出 · (巨鲸/爆仓)",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544626"
+     "text": "Cyber L2将于2027年1月11日停止运行",
+     "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792"
     },
     {
      "kind": "news",
-     "text": "2016年ETH巨鲸时隔一年疑似再次抛售5000枚ETH，约合719万美元 · (巨鲸/爆仓)",
-     "url": "https://www.panewslab.com/zh/articles/01a258ab-cbbe-749e-8108-c088e39c8716"
+     "text": "以太坊现货 ETF 昨日总净流出 1040.33 万美元，持续 17 日净流出 · (ETF资金流) · [利空]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544671"
     }
    ],
-   "trade_count": 6817020,
-   "open_interest_usd": 3747652763.75,
-   "open_interest": 2636314.42
+   "trade_count": 6752670,
+   "open_interest_usd": 3744984113.64,
+   "open_interest": 2640343.573
   },
   {
    "symbol": "SOLUSDT",
    "base": "SOL",
-   "price": 59.44,
-   "change_pct": -0.22,
-   "quote_volume": 1304574773.8,
-   "direction_note": "短线偏弱，关注是否超卖反弹。",
+   "price": 59.59,
+   "change_pct": -0.42,
+   "quote_volume": 1294941404.93,
+   "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
      "kind": "news",
-     "text": "FTX/Alameda Research地址将25.8万枚SOL转入币安，价值1565万美元 · (巨鲸/爆仓)",
-     "url": "https://www.panewslab.com/zh/articles/01a25862-0a35-728b-a63c-74bdf3584df2"
+     "text": "Cyber L2将于2027年1月11日停止运行",
+     "url": "https://www.panewslab.com/zh/articles/01a25937-77cd-730f-95bf-b74c127fd792"
     },
     {
      "kind": "news",
-     "text": "GMX：Solana部署遭套利攻击，净损失约42万美元",
-     "url": "https://www.panewslab.com/zh/articles/01a25832-5910-7728-86f4-8689492df282"
+     "text": "Proto 完成 500 万美元种子轮融资， Multicoin Capital 领投",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544666"
     },
     {
      "kind": "news",
-     "text": "后量子签名测试已取得进展， Solana 有望提前完成安全升级 · (网络升级) · [利好]",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544555"
+     "text": "美国 SOL 现货 ETF 单日总净流出 1221.53 万美元 · (ETF资金流) · [利空]",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544659"
     }
    ],
-   "trade_count": 1773284,
-   "open_interest_usd": 572361845.5,
-   "open_interest": 9629236.97
+   "trade_count": 1755867,
+   "open_interest_usd": 573877927.35,
+   "open_interest": 9630440.13
   },
   {
    "symbol": "ANTUSDT",
    "base": "ANT",
-   "price": 114.54,
-   "change_pct": -1.38,
-   "quote_volume": 813280682.19,
+   "price": 114.33,
+   "change_pct": -2.12,
+   "quote_volume": 807003719.62,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -958,16 +981,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/544639"
     }
    ],
-   "trade_count": 1752734,
-   "open_interest_usd": 428971613.73,
-   "open_interest": 3745168.62
+   "trade_count": 1731413,
+   "open_interest_usd": 428742866.65,
+   "open_interest": 3750046.94
   },
   {
    "symbol": "NVDAUSDT",
    "base": "NVDA",
-   "price": 128.85,
-   "change_pct": -3.38,
-   "quote_volume": 1394503080.54,
+   "price": 128.99,
+   "change_pct": -3.53,
+   "quote_volume": 1398674623.56,
    "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
@@ -986,33 +1009,16 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/543783"
     }
    ],
-   "trade_count": 2080423,
-   "open_interest_usd": 402049021.18,
-   "open_interest": 3120287.32
-  },
-  {
-   "symbol": "XAUUSDT",
-   "base": "XAU",
-   "price": 3778.34,
-   "change_pct": -0.11,
-   "quote_volume": 2106299801.16,
-   "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
-   "factors": [
-    {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
-    }
-   ],
-   "trade_count": 1537294,
-   "open_interest_usd": 383073152.04,
-   "open_interest": 101386.628
+   "trade_count": 2084490,
+   "open_interest_usd": 403774463.77,
+   "open_interest": 3130277.26
   },
   {
    "symbol": "SPCXUSDT",
    "base": "SPCX",
-   "price": 133.13,
-   "change_pct": 2.19,
-   "quote_volume": 344760890.28,
+   "price": 132.71,
+   "change_pct": 1.62,
+   "quote_volume": 346830845.82,
    "direction_note": "短线偏强，结合下方因素判断持续性。",
    "factors": [
     {
@@ -1021,16 +1027,33 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/543774"
     }
    ],
-   "trade_count": 871143,
-   "open_interest_usd": 378150772.62,
-   "open_interest": 2840462.5
+   "trade_count": 877998,
+   "open_interest_usd": 376741757.02,
+   "open_interest": 2838834.73
+  },
+  {
+   "symbol": "XAUUSDT",
+   "base": "XAU",
+   "price": 3760.2,
+   "change_pct": -0.71,
+   "quote_volume": 2152090936.75,
+   "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
+   "factors": [
+    {
+     "kind": "fallback",
+     "text": "未找到明确消息，疑似资金/情绪驱动"
+    }
+   ],
+   "trade_count": 1531915,
+   "open_interest_usd": 374026078.75,
+   "open_interest": 99469.73
   },
   {
    "symbol": "ZECUSDT",
    "base": "ZEC",
-   "price": 750.89,
-   "change_pct": -2.37,
-   "quote_volume": 1074213855.48,
+   "price": 755.13,
+   "change_pct": -2.57,
+   "quote_volume": 1058619196.46,
    "direction_note": "跌幅与近期利空/风险事件一致，反弹需确认。",
    "factors": [
     {
@@ -1049,18 +1072,23 @@
      "url": "https://www.odaily.news/zh-CN/newsflash/544568"
     }
    ],
-   "trade_count": 4682079,
-   "open_interest_usd": 357932464.84,
-   "open_interest": 476677.629
+   "trade_count": 4609104,
+   "open_interest_usd": 360639453.5,
+   "open_interest": 477585.917
   },
   {
    "symbol": "HYPEUSDT",
    "base": "HYPE",
-   "price": 59.183,
-   "change_pct": 0.01,
-   "quote_volume": 431615172.12,
-   "direction_note": "涨幅与近期利好新闻方向一致，注意短线过热。",
+   "price": 58.993,
+   "change_pct": -0.79,
+   "quote_volume": 424452305.64,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
+    {
+     "kind": "news",
+     "text": "浮盈回落至约 865 万美元， HYPE 大多头 0x66 目前持有价值约 2,657 万美元 HYPE 多单",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544664"
+    },
     {
      "kind": "news",
      "text": "Arthur Hayes过去两天共买入529万枚ENA和8607枚HYPE",
@@ -1070,33 +1098,29 @@
      "kind": "news",
      "text": "加密板块涨跌互现， DeFi 板块涨超 1%， SocialFi 板块跌近 4% · (大幅波动)",
      "url": "https://www.odaily.news/zh-CN/newsflash/544607"
-    },
-    {
-     "kind": "news",
-     "text": "美国 HYPE 现货 ETF 单日总净流入 134.50 万美元 · (ETF资金流) · [利好]",
-     "url": "https://www.odaily.news/zh-CN/newsflash/544569"
     }
    ],
-   "trade_count": 1991875,
-   "open_interest_usd": 302675418.46,
-   "open_interest": 5114229.06
+   "trade_count": 1954534,
+   "open_interest_usd": 301376373.99,
+   "open_interest": 5108680.25
   },
   {
    "symbol": "BNBUSDT",
    "base": "BNB",
-   "price": 446.05,
-   "change_pct": -0.94,
-   "quote_volume": 216786006.07,
-   "direction_note": "偏空但未见明确新闻，疑似资金流出或板块拖累。",
+   "price": 446.14,
+   "change_pct": -1.37,
+   "quote_volume": 212381178.63,
+   "direction_note": "短线偏弱，关注是否超卖反弹。",
    "factors": [
     {
-     "kind": "fallback",
-     "text": "未找到明确消息，疑似资金/情绪驱动"
+     "kind": "news",
+     "text": "Cyber 宣布逐步关闭 L2 网络， 12 月 11 日起用户可在 BNB Chain 按 1:1 比例领取 CYBER",
+     "url": "https://www.odaily.news/zh-CN/newsflash/544669"
     }
    ],
-   "trade_count": 985208,
-   "open_interest_usd": 249159377.27,
-   "open_interest": 558590.69
+   "trade_count": 968599,
+   "open_interest_usd": 249087060.09,
+   "open_interest": 558315.91
   }
  ],
  "oi_available": true,
