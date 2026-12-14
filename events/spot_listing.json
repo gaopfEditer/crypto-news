@@ -1,6 +1,6 @@
 {
   "type": "spot_listing",
-  "updated": 1797157392,
+  "updated": 1797246972,
   "events": [
     {
       "id": "e7062a3432d1648e",
@@ -3652,7 +3652,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797157392,
+      "last_updated_ts": 1797246972,
       "fields": {
         "ticker": "MON",
         "exchange": "Binance",
@@ -3667,9 +3667,9 @@
         "price_source": "CoinGecko monad hourly",
         "pre7d_change_pct": -13.39358725,
         "post_listing_change_pct": 2.067092111,
-        "btc_post_change_pct": -20.63101259,
-        "relative_vs_btc_post_pp": -7.487008263,
-        "post_window_hours": 267.5,
+        "btc_post_change_pct": -21.72955626,
+        "relative_vs_btc_post_pp": 6.7006883,
+        "post_window_hours": 292.4,
         "flags": null,
         "source_url": "https://www.binance.com/en/support/announcement/detail/05eeda9d94484204b67d2fb8dd7ebd38",
         "title": "Binance Will List Monad (MON) with Seed Tag Applied",
@@ -3932,7 +3932,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797157392,
+      "last_updated_ts": 1797246972,
       "fields": {
         "ticker": "STRN",
         "exchange": "Bithumb",
@@ -3947,9 +3947,9 @@
         "price_source": null,
         "pre7d_change_pct": null,
         "post_listing_change_pct": null,
-        "btc_post_change_pct": -0.01671335193,
+        "btc_post_change_pct": -1.400578892,
         "relative_vs_btc_post_pp": null,
-        "post_window_hours": 100.0,
+        "post_window_hours": 124.9,
         "flags": "no_price_data",
         "source_url": "https://feed.bithumb.com/notice/1656108",
         "title": "새턴(STRN) 원화 마켓 추가",
@@ -4002,7 +4002,7 @@
       "last_seen_ts": 1796803997,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797157392,
+      "last_updated_ts": 1797246972,
       "fields": {
         "ticker": "STRN",
         "exchange": "OKX",
@@ -4017,8 +4017,8 @@
         "status": "scheduled",
         "days_until": 0.1,
         "list_time_source": "instruments listTime",
-        "btc_post_change_pct": -2.092042371,
-        "post_window_hours": 95.4,
+        "btc_post_change_pct": -3.447183347,
+        "post_window_hours": 120.3,
         "title": "OKX spot STRN-USDT"
       },
       "pre7d_daily": [
@@ -4054,6 +4054,76 @@
           "D-2_pct": -0.09008333496,
           "D-1_pct": 2.115766331,
           "total_7d_pct": -18.55267791,
+          "price_source": "Binance BTCUSDT 1h"
+        }
+      ]
+    },
+    {
+      "id": "5c7ad577d1c30a40",
+      "event_ts": 1796820000,
+      "event_time_utc8": "2026-12-09 20:40",
+      "is_future": false,
+      "status": "occurred",
+      "data_source": "okx",
+      "last_seen_ts": null,
+      "absence_streak": 0,
+      "frozen": false,
+      "last_updated_ts": 1797246972,
+      "fields": {
+        "ticker": "STRN",
+        "exchange": "OKX",
+        "region": "global",
+        "pairs": "STRN-USDC",
+        "announce_time_utc8": null,
+        "list_time_utc8": "2026-12-09 20:40",
+        "list_utc8": "2026-12-09 20:40",
+        "list_time_source": "instruments listTime",
+        "coingecko_id": null,
+        "coingecko_match": null,
+        "price_source": null,
+        "pre7d_change_pct": null,
+        "post_listing_change_pct": null,
+        "btc_post_change_pct": -3.462208059,
+        "relative_vs_btc_post_pp": null,
+        "post_window_hours": 118.6,
+        "flags": "no_price_data",
+        "source_url": "https://www.okx.com/trade-spot/strn-usdc",
+        "title": "OKX spot STRN-USDC",
+        "announce_utc8": null
+      },
+      "pre7d_daily": [
+        {
+          "ticker": "STRN",
+          "exchange": "OKX",
+          "series": "STRN",
+          "list_time_utc8": "2026-12-09 20:40",
+          "list_utc8": "2026-12-09 20:40",
+          "D-7_start_utc8": "2026-12-02 20:40",
+          "D-7_pct": null,
+          "D-6_pct": null,
+          "D-5_pct": null,
+          "D-4_pct": null,
+          "D-3_pct": null,
+          "D-2_pct": null,
+          "D-1_pct": null,
+          "total_7d_pct": null,
+          "price_source": null
+        },
+        {
+          "ticker": "STRN",
+          "exchange": "OKX",
+          "series": "BTC",
+          "list_time_utc8": "2026-12-09 20:40",
+          "list_utc8": "2026-12-09 20:40",
+          "D-7_start_utc8": "2026-12-02 20:40",
+          "D-7_pct": -12.5185003,
+          "D-6_pct": -2.652933595,
+          "D-5_pct": -14.96764973,
+          "D-4_pct": 3.488689091,
+          "D-3_pct": 5.814430405,
+          "D-2_pct": 0.5790839029,
+          "D-1_pct": 1.478058676,
+          "total_7d_pct": -19.06415949,
           "price_source": "Binance BTCUSDT 1h"
         }
       ]
