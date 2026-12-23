@@ -1,6 +1,6 @@
 {
   "type": "spot_listing",
-  "updated": 1797915049,
+  "updated": 1797998354,
   "events": [
     {
       "id": "e7062a3432d1648e",
@@ -4142,7 +4142,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797915049,
+      "last_updated_ts": 1797998354,
       "fields": {
         "ticker": "MON",
         "exchange": "Binance",
@@ -4157,9 +4157,9 @@
         "price_source": "CoinGecko monad hourly",
         "pre7d_change_pct": -13.39358725,
         "post_listing_change_pct": 2.067092111,
-        "btc_post_change_pct": -23.47444934,
-        "relative_vs_btc_post_pp": 9.904185699,
-        "post_window_hours": 477.7,
+        "btc_post_change_pct": -21.49087593,
+        "relative_vs_btc_post_pp": 15.07798995,
+        "post_window_hours": 501.1,
         "flags": null,
         "source_url": "https://www.binance.com/en/support/announcement/detail/05eeda9d94484204b67d2fb8dd7ebd38",
         "title": "Binance Will List Monad (MON) with Seed Tag Applied",
@@ -5192,7 +5192,7 @@
       "last_seen_ts": 1796803997,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797915049,
+      "last_updated_ts": 1797998354,
       "fields": {
         "ticker": "STRN",
         "exchange": "OKX",
@@ -5207,8 +5207,8 @@
         "status": "scheduled",
         "days_until": 0.1,
         "list_time_source": "instruments listTime",
-        "btc_post_change_pct": -5.59964772,
-        "post_window_hours": 305.6,
+        "btc_post_change_pct": -3.152752176,
+        "post_window_hours": 329.0,
         "title": "OKX spot STRN-USDT"
       },
       "pre7d_daily": [
@@ -5468,7 +5468,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797915049,
+      "last_updated_ts": 1797998354,
       "fields": {
         "ticker": "STRN",
         "exchange": "OKX",
@@ -5483,9 +5483,9 @@
         "price_source": null,
         "pre7d_change_pct": null,
         "post_listing_change_pct": null,
-        "btc_post_change_pct": -5.614337485,
+        "btc_post_change_pct": -3.167822705,
         "relative_vs_btc_post_pp": null,
-        "post_window_hours": 304.0,
+        "post_window_hours": 327.3,
         "flags": "no_price_data",
         "source_url": "https://www.okx.com/trade-spot/strn-usdc",
         "title": "OKX spot STRN-USDC",
@@ -5888,7 +5888,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797915049,
+      "last_updated_ts": 1797998354,
       "fields": {
         "ticker": "GEN",
         "exchange": "Bithumb",
@@ -5903,9 +5903,9 @@
         "price_source": "CoinGecko genlayer hourly",
         "pre7d_change_pct": null,
         "post_listing_change_pct": -11.5703468,
-        "btc_post_change_pct": 2.42249181,
-        "relative_vs_btc_post_pp": 8.094596113,
-        "post_window_hours": 121.4,
+        "btc_post_change_pct": 5.077324475,
+        "relative_vs_btc_post_pp": 5.112623055,
+        "post_window_hours": 144.7,
         "flags": null,
         "source_url": "https://feed.bithumb.com/notice/1656260",
         "title": "젠레이어(GEN) 원화 마켓 추가 (거래 오픈 오후 5시 예정)",
@@ -6157,14 +6157,84 @@
           "price_source": "Binance BTCUSDT 1h"
         }
       ]
+    },
+    {
+      "id": "f57208d961b73c92",
+      "event_ts": 1797940800,
+      "event_time_utc8": "2026-12-22 20:00",
+      "is_future": false,
+      "status": "occurred",
+      "data_source": "bitget",
+      "last_seen_ts": null,
+      "absence_streak": 0,
+      "frozen": false,
+      "last_updated_ts": 1797998354,
+      "fields": {
+        "ticker": "STRATO",
+        "exchange": "Bitget",
+        "region": "global",
+        "pairs": null,
+        "announce_time_utc8": "2026-12-22 20:00",
+        "list_time_utc8": "2026-12-22 20:00",
+        "list_utc8": "2026-12-22 20:00",
+        "list_time_source": "announcement_time",
+        "coingecko_id": null,
+        "coingecko_match": null,
+        "price_source": null,
+        "pre7d_change_pct": null,
+        "post_listing_change_pct": null,
+        "btc_post_change_pct": 3.900477787,
+        "relative_vs_btc_post_pp": null,
+        "post_window_hours": 16.0,
+        "flags": "no_price_data",
+        "source_url": "https://www.bitget.com/en/support/articles/12560603903960",
+        "title": "[Initial listing] Bitget to list STRATO (STRATO) in the RWA zone",
+        "announce_utc8": "2026-12-22 20:00"
+      },
+      "pre7d_daily": [
+        {
+          "ticker": "STRATO",
+          "exchange": "Bitget",
+          "series": "STRATO",
+          "list_time_utc8": "2026-12-22 20:00",
+          "list_utc8": "2026-12-22 20:00",
+          "D-7_start_utc8": "2026-12-15 20:00",
+          "D-7_pct": null,
+          "D-6_pct": null,
+          "D-5_pct": null,
+          "D-4_pct": null,
+          "D-3_pct": null,
+          "D-2_pct": null,
+          "D-1_pct": null,
+          "total_7d_pct": null,
+          "price_source": null
+        },
+        {
+          "ticker": "STRATO",
+          "exchange": "Bitget",
+          "series": "BTC",
+          "list_time_utc8": "2026-12-22 20:00",
+          "list_utc8": "2026-12-22 20:00",
+          "D-7_start_utc8": "2026-12-15 20:00",
+          "D-7_pct": -3.042989688,
+          "D-6_pct": 4.079259487,
+          "D-5_pct": -2.684278807,
+          "D-4_pct": 6.053232175,
+          "D-3_pct": -1.534664775,
+          "D-2_pct": -2.895667798,
+          "D-1_pct": 0.2624059906,
+          "total_7d_pct": -0.1586567255,
+          "price_source": "Binance BTCUSDT 1h"
+        }
+      ]
     }
   ],
   "source_health": {
     "upbit": {
       "last_count": 0,
-      "consecutive_ok": 1,
+      "consecutive_ok": 0,
       "last_ok_ts": 1797915049,
-      "last_run_ok": true,
+      "last_run_ok": false,
       "last_run_count": 0
     },
     "okx": {
