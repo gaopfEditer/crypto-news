@@ -1,6 +1,6 @@
 {
   "type": "spot_listing",
-  "updated": 1797998354,
+  "updated": 1798085763,
   "events": [
     {
       "id": "e7062a3432d1648e",
@@ -4142,7 +4142,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797998354,
+      "last_updated_ts": 1798085763,
       "fields": {
         "ticker": "MON",
         "exchange": "Binance",
@@ -4157,9 +4157,9 @@
         "price_source": "CoinGecko monad hourly",
         "pre7d_change_pct": -13.39358725,
         "post_listing_change_pct": 2.067092111,
-        "btc_post_change_pct": -21.49087593,
-        "relative_vs_btc_post_pp": 15.07798995,
-        "post_window_hours": 501.1,
+        "btc_post_change_pct": -21.24381792,
+        "relative_vs_btc_post_pp": 18.52065264,
+        "post_window_hours": 525.4,
         "flags": null,
         "source_url": "https://www.binance.com/en/support/announcement/detail/05eeda9d94484204b67d2fb8dd7ebd38",
         "title": "Binance Will List Monad (MON) with Seed Tag Applied",
@@ -5192,7 +5192,7 @@
       "last_seen_ts": 1796803997,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797998354,
+      "last_updated_ts": 1798085763,
       "fields": {
         "ticker": "STRN",
         "exchange": "OKX",
@@ -5207,8 +5207,8 @@
         "status": "scheduled",
         "days_until": 0.1,
         "list_time_source": "instruments listTime",
-        "btc_post_change_pct": -3.152752176,
-        "post_window_hours": 329.0,
+        "btc_post_change_pct": -2.847986475,
+        "post_window_hours": 353.2,
         "title": "OKX spot STRN-USDT"
       },
       "pre7d_daily": [
@@ -5468,7 +5468,7 @@
       "last_seen_ts": null,
       "absence_streak": 0,
       "frozen": false,
-      "last_updated_ts": 1797998354,
+      "last_updated_ts": 1798085763,
       "fields": {
         "ticker": "STRN",
         "exchange": "OKX",
@@ -5483,9 +5483,9 @@
         "price_source": null,
         "pre7d_change_pct": null,
         "post_listing_change_pct": null,
-        "btc_post_change_pct": -3.167822705,
+        "btc_post_change_pct": -2.86310443,
         "relative_vs_btc_post_pp": null,
-        "post_window_hours": 327.3,
+        "post_window_hours": 351.6,
         "flags": "no_price_data",
         "source_url": "https://www.okx.com/trade-spot/strn-usdc",
         "title": "OKX spot STRN-USDC",
@@ -6227,6 +6227,146 @@
           "price_source": "Binance BTCUSDT 1h"
         }
       ]
+    },
+    {
+      "id": "b5975a1e546804fd",
+      "event_ts": 1798012560,
+      "event_time_utc8": "2026-12-23 15:56",
+      "is_future": false,
+      "status": "occurred",
+      "data_source": "bithumb",
+      "last_seen_ts": null,
+      "absence_streak": 0,
+      "frozen": false,
+      "last_updated_ts": 1798085763,
+      "fields": {
+        "ticker": "DGAI",
+        "exchange": "Bithumb",
+        "region": "KR",
+        "pairs": "KRW",
+        "announce_time_utc8": "2026-12-23 15:56",
+        "list_time_utc8": "2026-12-23 15:56",
+        "list_utc8": "2026-12-23 15:56",
+        "list_time_source": "bithumb_v1_notices",
+        "coingecko_id": "dgrid-ai",
+        "coingecko_match": "search(symbol-only, rank 198)",
+        "price_source": "CoinGecko dgrid-ai hourly",
+        "pre7d_change_pct": -8.501150501,
+        "post_listing_change_pct": -1.720239121,
+        "btc_post_change_pct": -0.1810808673,
+        "relative_vs_btc_post_pp": -1.539158253,
+        "post_window_hours": 20.3,
+        "flags": null,
+        "source_url": "https://feed.bithumb.com/notice/1656385",
+        "title": "디그리드에이아이(DGAI) 원화 마켓 추가(거래 오픈 오후 7시 30분 예정)",
+        "announce_utc8": "2026-12-23 15:56"
+      },
+      "pre7d_daily": [
+        {
+          "ticker": "DGAI",
+          "exchange": "Bithumb",
+          "series": "DGAI",
+          "list_time_utc8": "2026-12-23 15:56",
+          "list_utc8": "2026-12-23 15:56",
+          "D-7_start_utc8": "2026-12-16 15:56",
+          "D-7_pct": 1.061733287,
+          "D-6_pct": 1.759859236,
+          "D-5_pct": -6.422041542,
+          "D-4_pct": -6.853066989,
+          "D-3_pct": 0.428377004,
+          "D-2_pct": 2.640122275,
+          "D-1_pct": -0.9768671065,
+          "total_7d_pct": -8.501150501,
+          "price_source": "CoinGecko dgrid-ai hourly"
+        },
+        {
+          "ticker": "DGAI",
+          "exchange": "Bithumb",
+          "series": "BTC",
+          "list_time_utc8": "2026-12-23 15:56",
+          "list_utc8": "2026-12-23 15:56",
+          "D-7_start_utc8": "2026-12-16 15:56",
+          "D-7_pct": 1.602596514,
+          "D-6_pct": -0.5792389893,
+          "D-5_pct": 4.933343114,
+          "D-4_pct": -1.129228285,
+          "D-3_pct": -1.450253951,
+          "D-2_pct": -2.178543625,
+          "D-1_pct": 5.391488424,
+          "total_7d_pct": 6.47765921,
+          "price_source": "Binance BTCUSDT 1h"
+        }
+      ]
+    },
+    {
+      "id": "2cbb6ccb97e41555",
+      "event_ts": 1798076220,
+      "event_time_utc8": "2026-12-24 09:37",
+      "is_future": false,
+      "status": "occurred",
+      "data_source": "bithumb",
+      "last_seen_ts": null,
+      "absence_streak": 0,
+      "frozen": false,
+      "last_updated_ts": 1798085763,
+      "fields": {
+        "ticker": "NOT",
+        "exchange": "Bithumb",
+        "region": "KR",
+        "pairs": "KRW",
+        "announce_time_utc8": "2026-12-24 09:37",
+        "list_time_utc8": "2026-12-24 09:37",
+        "list_utc8": "2026-12-24 09:37",
+        "list_time_source": "bithumb_v1_notices",
+        "coingecko_id": "notcoin",
+        "coingecko_match": "search(symbol-only, rank 562)",
+        "price_source": "Binance NOTUSDT 1h",
+        "pre7d_change_pct": 21.42857143,
+        "post_listing_change_pct": 3.676470588,
+        "btc_post_change_pct": 0.3555173343,
+        "relative_vs_btc_post_pp": 3.320953254,
+        "post_window_hours": 2.6,
+        "flags": null,
+        "source_url": "https://feed.bithumb.com/notice/1656391",
+        "title": "낫코인(NOT) 원화 마켓 추가 (거래 오픈 오후 12시 30분 예정)",
+        "announce_utc8": "2026-12-24 09:37"
+      },
+      "pre7d_daily": [
+        {
+          "ticker": "NOT",
+          "exchange": "Bithumb",
+          "series": "NOT",
+          "list_time_utc8": "2026-12-24 09:37",
+          "list_utc8": "2026-12-24 09:37",
+          "D-7_start_utc8": "2026-12-17 09:37",
+          "D-7_pct": 39.28571429,
+          "D-6_pct": -10.8974359,
+          "D-5_pct": 2.517985612,
+          "D-4_pct": 2.105263158,
+          "D-3_pct": -4.12371134,
+          "D-2_pct": -4.659498208,
+          "D-1_pct": 2.255639098,
+          "total_7d_pct": 21.42857143,
+          "price_source": "Binance NOTUSDT 1h"
+        },
+        {
+          "ticker": "NOT",
+          "exchange": "Bithumb",
+          "series": "BTC",
+          "list_time_utc8": "2026-12-24 09:37",
+          "list_utc8": "2026-12-24 09:37",
+          "D-7_start_utc8": "2026-12-17 09:37",
+          "D-7_pct": 2.035186451,
+          "D-6_pct": 2.162494774,
+          "D-5_pct": 1.566105314,
+          "D-4_pct": -2.099492719,
+          "D-3_pct": -2.104772014,
+          "D-2_pct": 5.488554047,
+          "D-1_pct": -0.9944676238,
+          "total_7d_pct": 5.974534704,
+          "price_source": "Binance BTCUSDT 1h"
+        }
+      ]
     }
   ],
   "source_health": {
@@ -6241,6 +6381,13 @@
       "last_count": 1,
       "consecutive_ok": 0,
       "last_ok_ts": 1796803997,
+      "last_run_ok": false,
+      "last_run_count": 0
+    },
+    "bitget": {
+      "last_count": 0,
+      "consecutive_ok": 0,
+      "last_ok_ts": null,
       "last_run_ok": false,
       "last_run_count": 0
     }
